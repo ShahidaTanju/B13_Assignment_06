@@ -1,0 +1,152 @@
+[
+    {
+        "id": 1,
+        "name": "Starter Plan",
+        "description": "Basic tools for individuals getting started",
+        "price": 9,
+        "period": "monthly",
+        "tag": "new",
+        "tagType": "new",
+        "features": [
+            "10 templates",
+            "Basic ATS optimization",
+            "Export to PDF"
+        ],
+        "icon": "starter-icon"
+    },
+    {
+        "id": 2,
+        "name": "Pro Plan",
+        "description": "Advanced features for professionals",
+        "price": 19,
+        "period": "monthly",
+        "tag": "popular",
+        "tagType": "popular",
+        "features": [
+            "50+ templates",
+            "Advanced ATS optimization",
+            "Export to PDF"
+        ],
+        "icon": "pro-icon"
+    },
+    {
+        "id": 3,
+        "name": "Enterprise Plan",
+        "description": "Full suite for teams and organizations",
+        "price": 49,
+        "period": "monthly",
+        "tag": "best seller",
+        "tagType": "best",
+        "features": [
+            "100+ templates",
+            "Full ATS optimization",
+            "Team collaboration"
+        ],
+        "icon": "enterprise-icon"
+    },
+    {
+        "id": 4,
+        "name": "Lifetime Access",
+        "description": "One-time payment for lifetime features",
+        "price": 99,
+        "period": "one-time",
+        "tag": "best seller",
+        "tagType": "best",
+        "features": [
+            "All templates",
+            "ATS optimization",
+            "Lifetime updates"
+        ],
+        "icon": "lifetime-icon"
+    },
+    {
+        "id": 5,
+        "name": "Basic Yearly",
+        "description": "Affordable yearly plan for individuals",
+        "price": 90,
+        "period": "yearly",
+        "tag": "new",
+        "tagType": "new",
+        "features": [
+            "20 templates",
+            "Basic ATS optimization",
+            "Export to PDF"
+        ],
+        "icon": "yearly-basic-icon"
+    },
+    {
+        "id": 6,
+        "name": "Pro Yearly",
+        "description": "Best value yearly plan for professionals",
+        "price": 180,
+        "period": "yearly",
+        "tag": "popular",
+        "tagType": "popular",
+        "features": [
+            "70+ templates",
+            "Advanced ATS optimization",
+            "Priority support"
+        ],
+        "icon": "yearly-pro-icon"
+    },
+    {
+        "id": 7,
+        "name": "Student Plan",
+        "description": "Discounted plan for students",
+        "price": 5,
+        "period": "monthly",
+        "tag": "new",
+        "tagType": "new",
+        "features": [
+            "15 templates",
+            "Basic ATS optimization",
+            "Export to PDF"
+        ],
+        "icon": "student-icon"
+    },
+    {
+        "id": 8,
+        "name": "Freelancer Pack",
+        "description": "Tools tailored for freelancers",
+        "price": 15,
+        "period": "monthly",
+        "tag": "popular",
+        "tagType": "popular",
+        "features": [
+            "40 templates",
+            "Client resume versions",
+            "Export to PDF"
+        ],
+        "icon": "freelancer-icon"
+    },
+    {
+        "id": 9,
+        "name": "Premium Plus",
+        "description": "All features with premium support",
+        "price": 29,
+        "period": "monthly",
+        "tag": "best seller",
+        "tagType": "best",
+        "features": [
+            "100+ templates",
+            "Full ATS optimization",
+            "1-on-1 support"
+        ],
+        "icon": "premium-plus-icon"
+    },
+    {
+        "id": 10,
+        "name": "Custom Plan",
+        "description": "Flexible plan for custom needs",
+        "price": 0,
+        "period": "monthly",
+        "tag": "new",
+        "tagType": "new",
+        "features": [
+            "Custom templates",
+            "Dedicated support",
+            "Flexible features"
+        ],
+        "icon": "custom-icon"
+    }
+]
