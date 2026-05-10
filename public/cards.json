@@ -12,7 +12,7 @@
             "Basic ATS optimization",
             "Export to PDF"
         ],
-        "icon": "starter-icon"
+        "icon": "https://placehold.co/64x64?text=Starter"
     },
     {
         "id": 2,
@@ -27,7 +27,7 @@
             "Advanced ATS optimization",
             "Export to PDF"
         ],
-        "icon": "pro-icon"
+        "icon": "https://placehold.co/64x64?text=Pro"
     },
     {
         "id": 3,
@@ -42,7 +42,7 @@
             "Full ATS optimization",
             "Team collaboration"
         ],
-        "icon": "enterprise-icon"
+        "icon": "https://placehold.co/64x64?text=Enterprise"
     },
     {
         "id": 4,
@@ -57,7 +57,7 @@
             "ATS optimization",
             "Lifetime updates"
         ],
-        "icon": "lifetime-icon"
+        "icon": "https://placehold.co/64x64?text=Lifetime"
     },
     {
         "id": 5,
@@ -72,7 +72,7 @@
             "Basic ATS optimization",
             "Export to PDF"
         ],
-        "icon": "yearly-basic-icon"
+        "icon": "https://placehold.co/64x64?text=Yearly+Basic"
     },
     {
         "id": 6,
@@ -87,7 +87,7 @@
             "Advanced ATS optimization",
             "Priority support"
         ],
-        "icon": "yearly-pro-icon"
+        "icon": "https://placehold.co/64x64?text=Yearly+Pro"
     },
     {
         "id": 7,
@@ -102,7 +102,7 @@
             "Basic ATS optimization",
             "Export to PDF"
         ],
-        "icon": "student-icon"
+        "icon": "https://placehold.co/64x64?text=Student"
     },
     {
         "id": 8,
@@ -117,7 +117,7 @@
             "Client resume versions",
             "Export to PDF"
         ],
-        "icon": "freelancer-icon"
+        "icon": "https://placehold.co/64x64?text=Freelancer"
     },
     {
         "id": 9,
@@ -132,7 +132,7 @@
             "Full ATS optimization",
             "1-on-1 support"
         ],
-        "icon": "premium-plus-icon"
+        "icon": "https://placehold.co/64x64?text=Premium"
     },
     {
         "id": 10,
@@ -147,6 +147,6 @@
             "Dedicated support",
             "Flexible features"
         ],
-        "icon": "custom-icon"
+        "icon": "https://placehold.co/64x64?text=Custom"
     }
 ]

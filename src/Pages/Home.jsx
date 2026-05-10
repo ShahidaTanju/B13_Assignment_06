@@ -6,8 +6,11 @@ const Home = () => {
     return (
         <div>
             <Navbar></Navbar>
-            <Hero></Hero>
-            <AllCards></AllCards>
+
+            <div className="px-30">
+                <Hero></Hero>
+                <AllCards></AllCards>
+            </div>
         </div>
     );
 
