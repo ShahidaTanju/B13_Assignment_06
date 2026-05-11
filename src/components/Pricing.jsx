@@ -87,7 +87,7 @@ const Pricing = () => {
                             <div className="flex justify-between">
                                 <div>
                                     <h2 className="text-3xl  font-bold">Enterprise</h2>
-                                    <p className="text-sm  pt-3">For teams and businesses</p>
+                                    <p className="text-sm text-gray-600 pt-3">For teams and businesses</p>
                                     <span className="text-4xl font-bold pt-6">$99/mo</span>
                                 </div>
                             </div>
