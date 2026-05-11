@@ -12,7 +12,7 @@
             "Basic ATS optimization",
             "Export to PDF"
         ],
-        "icon": "https://placehold.co/64x64?text=Starter"
+        "icon": "https://api.dicebear.com/7.x/shapes/svg?seed=starter"
     },
     {
         "id": 2,
@@ -27,7 +27,7 @@
             "Advanced ATS optimization",
             "Export to PDF"
         ],
-        "icon": "https://placehold.co/64x64?text=Pro"
+        "icon": "https://api.dicebear.com/7.x/shapes/svg?seed=pro"
     },
     {
         "id": 3,
@@ -42,7 +42,7 @@
             "Full ATS optimization",
             "Team collaboration"
         ],
-        "icon": "https://placehold.co/64x64?text=Enterprise"
+        "icon": "https://api.dicebear.com/7.x/shapes/svg?seed=enterprise"
     },
     {
         "id": 4,
@@ -57,7 +57,7 @@
             "ATS optimization",
             "Lifetime updates"
         ],
-        "icon": "https://placehold.co/64x64?text=Lifetime"
+        "icon": "https://api.dicebear.com/7.x/shapes/svg?seed=lifetime"
     },
     {
         "id": 5,
@@ -72,7 +72,7 @@
             "Basic ATS optimization",
             "Export to PDF"
         ],
-        "icon": "https://placehold.co/64x64?text=Yearly+Basic"
+        "icon": "https://api.dicebear.com/7.x/shapes/svg?seed=yearly-basic"
     },
     {
         "id": 6,
@@ -87,7 +87,7 @@
             "Advanced ATS optimization",
             "Priority support"
         ],
-        "icon": "https://placehold.co/64x64?text=Yearly+Pro"
+        "icon": "https://api.dicebear.com/7.x/shapes/svg?seed=yearly-pro"
     },
     {
         "id": 7,
@@ -102,7 +102,7 @@
             "Basic ATS optimization",
             "Export to PDF"
         ],
-        "icon": "https://placehold.co/64x64?text=Student"
+        "icon": "https://api.dicebear.com/7.x/shapes/svg?seed=student"
     },
     {
         "id": 8,
@@ -117,7 +117,7 @@
             "Client resume versions",
             "Export to PDF"
         ],
-        "icon": "https://placehold.co/64x64?text=Freelancer"
+        "icon": "https://api.dicebear.com/7.x/shapes/svg?seed=freelancer"
     },
     {
         "id": 9,
@@ -132,7 +132,7 @@
             "Full ATS optimization",
             "1-on-1 support"
         ],
-        "icon": "https://placehold.co/64x64?text=Premium"
+        "icon": "https://api.dicebear.com/7.x/shapes/svg?seed=premium"
     },
     {
         "id": 10,
@@ -147,6 +147,6 @@
             "Dedicated support",
             "Flexible features"
         ],
-        "icon": "https://placehold.co/64x64?text=Custom"
+        "icon": "https://api.dicebear.com/7.x/shapes/svg?seed=custom"
     }
 ]
