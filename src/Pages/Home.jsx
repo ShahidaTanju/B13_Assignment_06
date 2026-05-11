@@ -2,6 +2,7 @@ import AllCards from "../components/AllCards";
 import GetStarted from "../components/GetStarted";
 import Hero from "../components/hero";
 import Navbar from "../components/navbar";
+import Pricing from "../components/Pricing";
 
 const Home = () => {
     return (
@@ -13,6 +14,7 @@ const Home = () => {
                 <AllCards></AllCards>
             </div>
             <GetStarted></GetStarted>
+            <Pricing></Pricing>
         </div>
     );
 
